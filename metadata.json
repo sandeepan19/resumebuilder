@@ -1,0 +1,6 @@
+{
+  "name": "ResuMate AI - AI Resume Builder & Career Coach",
+  "description": "ATS-optimized resume builder, career coach, keyword gap analyzer, and X-Y-Z bullet point enhancer powered by Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
